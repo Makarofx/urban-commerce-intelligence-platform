@@ -1,0 +1,2088 @@
+{
+  "generated_at": "2026-07-05T06:35:49+00:00",
+  "source_sql": "sql/business_metrics.sql",
+  "queries": {
+    "executive_overview": {
+      "row_count": 1,
+      "records": [
+        {
+          "forecast_rows": 560,
+          "avg_forecast_demand": 6.937479904631647,
+          "stockout_risk_rows": 0.0,
+          "scored_customers": 87008,
+          "avg_churn_probability": 0.9764249977173318,
+          "experiment_runs": 1,
+          "ranked_locations": 25
+        }
+      ]
+    },
+    "forecast_accuracy_latest": {
+      "row_count": 3,
+      "records": [
+        {
+          "model_name": "exponential_smoothing",
+          "mape": 1.0525329498159741,
+          "mae": 5.585297471684459,
+          "rmse": 7.897021816567923,
+          "bias": -0.04125628722287271
+        },
+        {
+          "model_name": "xgboost",
+          "mape": 1.2482268573280377,
+          "mae": 5.851286985618728,
+          "rmse": 7.8339355436810125,
+          "bias": 0.0937259051424402
+        },
+        {
+          "model_name": "seasonal_naive",
+          "mape": 1.4979078578744331,
+          "mae": 7.701785714285714,
+          "rmse": 11.04754335975715,
+          "bias": 0.049785190801111955
+        }
+      ]
+    },
+    "inventory_risk_top_items": {
+      "row_count": 20,
+      "records": [
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-05-28T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 22.089240027539546,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 42.14046039283789,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-05-29T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 19.530560031473765,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 39.5817803967721,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-05-27T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 19.453085024097103,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 39.50430538939544,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-03T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 19.261283459947187,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 39.31250382524553,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-04T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 19.2338832364972,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 39.28510360179554,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-02T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 19.04380420196441,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 39.095024567262755,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-09T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.985675619059343,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 39.036895984357685,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-10T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.977371535787192,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 39.028591901085534,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-08T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.944698942228882,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.995919307527224,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-15T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.938967129668196,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.990187494966534,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-16T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.938148299302384,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.989368664600725,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-11T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.93681268947862,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.98803305477696,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-17T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.931358682194247,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.98257904749259,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-14T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.92969176754093,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.98091213283927,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-18T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.92478541739526,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.976005782693605,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-19T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.923067235669063,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.9742876009674,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-13T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.904145313677876,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.95536567897622,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-12T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.894374039904537,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.94559440520288,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-07T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.864764232650067,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.91598459794841,
+          "stockout_risk_flag": false
+        },
+        {
+          "item_id": "HOBBIES_1_008",
+          "store_id": "CA_1",
+          "forecast_date": "2016-06-05T00:00:00",
+          "model_name": "exponential_smoothing",
+          "forecast_demand": 18.82597512349115,
+          "safety_stock": 20.05122036529834,
+          "reorder_point": 38.877195488789496,
+          "stockout_risk_flag": false
+        }
+      ]
+    },
+    "growth_lifecycle_segments": {
+      "row_count": 4,
+      "records": [
+        {
+          "lifecycle_segment": "at_risk",
+          "customers": 47837,
+          "avg_repeat_purchase_probability": 0.017821647612685013,
+          "avg_churn_probability": 0.9821783523873489
+        },
+        {
+          "lifecycle_segment": "needs_nurture",
+          "customers": 27806,
+          "avg_repeat_purchase_probability": 0.0245784613833773,
+          "avg_churn_probability": 0.9754215386166017
+        },
+        {
+          "lifecycle_segment": "new_customer",
+          "customers": 10711,
+          "avg_repeat_purchase_probability": 0.04309984482578761,
+          "avg_churn_probability": 0.9569001551742168
+        },
+        {
+          "lifecycle_segment": "repeat_active",
+          "customers": 654,
+          "avg_repeat_purchase_probability": 0.08197019360263902,
+          "avg_churn_probability": 0.9180298063973605
+        }
+      ]
+    },
+    "growth_funnel_metrics": {
+      "row_count": 5,
+      "records": [
+        {
+          "metric_name": "average_order_value",
+          "metric_value": 137.75407637889444,
+          "metric_unit": "currency",
+          "details": "Mean item revenue per order."
+        },
+        {
+          "metric_name": "delivered_order_rate",
+          "metric_value": 0.9702034372140264,
+          "metric_unit": "ratio",
+          "details": "Share of orders marked delivered."
+        },
+        {
+          "metric_name": "orders",
+          "metric_value": 99441.0,
+          "metric_unit": "orders",
+          "details": "Unique order count."
+        },
+        {
+          "metric_name": "repeat_customer_rate",
+          "metric_value": 0.031187562437562436,
+          "metric_unit": "ratio",
+          "details": "Share of customers with more than one order."
+        },
+        {
+          "metric_name": "unique_customers",
+          "metric_value": 96096.0,
+          "metric_unit": "customers",
+          "details": "Customers with at least one order."
+        }
+      ]
+    },
+    "cohort_retention_summary": {
+      "row_count": 225,
+      "records": [
+        {
+          "cohort_month": "2016-09-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 4,
+          "active_customers": 4,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 321,
+          "active_customers": 321,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 321,
+          "active_customers": 1,
+          "retention_rate": 0.003115264797507788
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 321,
+          "active_customers": 1,
+          "retention_rate": 0.003115264797507788
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 321,
+          "active_customers": 1,
+          "retention_rate": 0.003115264797507788
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 321,
+          "active_customers": 1,
+          "retention_rate": 0.003115264797507788
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 15,
+          "cohort_customers": 321,
+          "active_customers": 1,
+          "retention_rate": 0.003115264797507788
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 17,
+          "cohort_customers": 321,
+          "active_customers": 1,
+          "retention_rate": 0.003115264797507788
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 19,
+          "cohort_customers": 321,
+          "active_customers": 2,
+          "retention_rate": 0.006230529595015576
+        },
+        {
+          "cohort_month": "2016-10-01T00:00:00",
+          "months_since_cohort": 20,
+          "cohort_customers": 321,
+          "active_customers": 2,
+          "retention_rate": 0.006230529595015576
+        },
+        {
+          "cohort_month": "2016-12-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 1,
+          "active_customers": 1,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2016-12-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 1,
+          "active_customers": 1,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 764,
+          "active_customers": 764,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 764,
+          "active_customers": 3,
+          "retention_rate": 0.003926701570680628
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 764,
+          "active_customers": 2,
+          "retention_rate": 0.002617801047120419
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 764,
+          "active_customers": 3,
+          "retention_rate": 0.003926701570680628
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 764,
+          "active_customers": 4,
+          "retention_rate": 0.005235602094240838
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 764,
+          "active_customers": 3,
+          "retention_rate": 0.003926701570680628
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 764,
+          "active_customers": 6,
+          "retention_rate": 0.007853403141361256
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 764,
+          "active_customers": 3,
+          "retention_rate": 0.003926701570680628
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 14,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 15,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 16,
+          "cohort_customers": 764,
+          "active_customers": 2,
+          "retention_rate": 0.002617801047120419
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 17,
+          "cohort_customers": 764,
+          "active_customers": 3,
+          "retention_rate": 0.003926701570680628
+        },
+        {
+          "cohort_month": "2017-01-01T00:00:00",
+          "months_since_cohort": 19,
+          "cohort_customers": 764,
+          "active_customers": 1,
+          "retention_rate": 0.0013089005235602095
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 1752,
+          "active_customers": 1752,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 1752,
+          "active_customers": 4,
+          "retention_rate": 0.00228310502283105
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 1752,
+          "active_customers": 5,
+          "retention_rate": 0.0028538812785388126
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 1752,
+          "active_customers": 2,
+          "retention_rate": 0.001141552511415525
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 1752,
+          "active_customers": 7,
+          "retention_rate": 0.003995433789954338
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 1752,
+          "active_customers": 2,
+          "retention_rate": 0.001141552511415525
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 1752,
+          "active_customers": 4,
+          "retention_rate": 0.00228310502283105
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 1752,
+          "active_customers": 3,
+          "retention_rate": 0.0017123287671232876
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 1752,
+          "active_customers": 3,
+          "retention_rate": 0.0017123287671232876
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 1752,
+          "active_customers": 4,
+          "retention_rate": 0.00228310502283105
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 1752,
+          "active_customers": 2,
+          "retention_rate": 0.001141552511415525
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 1752,
+          "active_customers": 5,
+          "retention_rate": 0.0028538812785388126
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 1752,
+          "active_customers": 3,
+          "retention_rate": 0.0017123287671232876
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 1752,
+          "active_customers": 3,
+          "retention_rate": 0.0017123287671232876
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 14,
+          "cohort_customers": 1752,
+          "active_customers": 2,
+          "retention_rate": 0.001141552511415525
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 15,
+          "cohort_customers": 1752,
+          "active_customers": 1,
+          "retention_rate": 0.0005707762557077625
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 16,
+          "cohort_customers": 1752,
+          "active_customers": 1,
+          "retention_rate": 0.0005707762557077625
+        },
+        {
+          "cohort_month": "2017-02-01T00:00:00",
+          "months_since_cohort": 17,
+          "cohort_customers": 1752,
+          "active_customers": 4,
+          "retention_rate": 0.00228310502283105
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 2636,
+          "active_customers": 2636,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 2636,
+          "active_customers": 13,
+          "retention_rate": 0.004931714719271623
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 2636,
+          "active_customers": 10,
+          "retention_rate": 0.0037936267071320183
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 2636,
+          "active_customers": 10,
+          "retention_rate": 0.0037936267071320183
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 2636,
+          "active_customers": 9,
+          "retention_rate": 0.0034142640364188165
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 2636,
+          "active_customers": 4,
+          "retention_rate": 0.0015174506828528073
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 2636,
+          "active_customers": 4,
+          "retention_rate": 0.0015174506828528073
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 2636,
+          "active_customers": 8,
+          "retention_rate": 0.0030349013657056147
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 2636,
+          "active_customers": 9,
+          "retention_rate": 0.0034142640364188165
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 2636,
+          "active_customers": 2,
+          "retention_rate": 0.0007587253414264037
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 2636,
+          "active_customers": 10,
+          "retention_rate": 0.0037936267071320183
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 2636,
+          "active_customers": 4,
+          "retention_rate": 0.0015174506828528073
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 2636,
+          "active_customers": 6,
+          "retention_rate": 0.002276176024279211
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 2636,
+          "active_customers": 3,
+          "retention_rate": 0.0011380880121396055
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 14,
+          "cohort_customers": 2636,
+          "active_customers": 4,
+          "retention_rate": 0.0015174506828528073
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 15,
+          "cohort_customers": 2636,
+          "active_customers": 6,
+          "retention_rate": 0.002276176024279211
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 16,
+          "cohort_customers": 2636,
+          "active_customers": 2,
+          "retention_rate": 0.0007587253414264037
+        },
+        {
+          "cohort_month": "2017-03-01T00:00:00",
+          "months_since_cohort": 17,
+          "cohort_customers": 2636,
+          "active_customers": 4,
+          "retention_rate": 0.0015174506828528073
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 2352,
+          "active_customers": 2352,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 2352,
+          "active_customers": 14,
+          "retention_rate": 0.005952380952380952
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 2352,
+          "active_customers": 5,
+          "retention_rate": 0.0021258503401360546
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 2352,
+          "active_customers": 4,
+          "retention_rate": 0.0017006802721088435
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 2352,
+          "active_customers": 8,
+          "retention_rate": 0.003401360544217687
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 2352,
+          "active_customers": 6,
+          "retention_rate": 0.002551020408163265
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 2352,
+          "active_customers": 8,
+          "retention_rate": 0.003401360544217687
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 2352,
+          "active_customers": 7,
+          "retention_rate": 0.002976190476190476
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 2352,
+          "active_customers": 7,
+          "retention_rate": 0.002976190476190476
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 2352,
+          "active_customers": 4,
+          "retention_rate": 0.0017006802721088435
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 2352,
+          "active_customers": 6,
+          "retention_rate": 0.002551020408163265
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 2352,
+          "active_customers": 2,
+          "retention_rate": 0.0008503401360544217
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 2352,
+          "active_customers": 2,
+          "retention_rate": 0.0008503401360544217
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 2352,
+          "active_customers": 1,
+          "retention_rate": 0.00042517006802721087
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 14,
+          "cohort_customers": 2352,
+          "active_customers": 2,
+          "retention_rate": 0.0008503401360544217
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 15,
+          "cohort_customers": 2352,
+          "active_customers": 2,
+          "retention_rate": 0.0008503401360544217
+        },
+        {
+          "cohort_month": "2017-04-01T00:00:00",
+          "months_since_cohort": 16,
+          "cohort_customers": 2352,
+          "active_customers": 5,
+          "retention_rate": 0.0021258503401360546
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 3596,
+          "active_customers": 3596,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 3596,
+          "active_customers": 18,
+          "retention_rate": 0.005005561735261402
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 3596,
+          "active_customers": 18,
+          "retention_rate": 0.005005561735261402
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 3596,
+          "active_customers": 14,
+          "retention_rate": 0.00389321468298109
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 3596,
+          "active_customers": 11,
+          "retention_rate": 0.0030589543937708566
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 3596,
+          "active_customers": 12,
+          "retention_rate": 0.0033370411568409346
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 3596,
+          "active_customers": 15,
+          "retention_rate": 0.004171301446051168
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 3596,
+          "active_customers": 6,
+          "retention_rate": 0.0016685205784204673
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 3596,
+          "active_customers": 9,
+          "retention_rate": 0.002502780867630701
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 3596,
+          "active_customers": 11,
+          "retention_rate": 0.0030589543937708566
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 3596,
+          "active_customers": 9,
+          "retention_rate": 0.002502780867630701
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 3596,
+          "active_customers": 12,
+          "retention_rate": 0.0033370411568409346
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 3596,
+          "active_customers": 9,
+          "retention_rate": 0.002502780867630701
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 3596,
+          "active_customers": 1,
+          "retention_rate": 0.00027808676307007786
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 14,
+          "cohort_customers": 3596,
+          "active_customers": 7,
+          "retention_rate": 0.001946607341490545
+        },
+        {
+          "cohort_month": "2017-05-01T00:00:00",
+          "months_since_cohort": 15,
+          "cohort_customers": 3596,
+          "active_customers": 9,
+          "retention_rate": 0.002502780867630701
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 3139,
+          "active_customers": 3139,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 3139,
+          "active_customers": 15,
+          "retention_rate": 0.004778591908251036
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 3139,
+          "active_customers": 11,
+          "retention_rate": 0.003504300732717426
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 3139,
+          "active_customers": 13,
+          "retention_rate": 0.00414144632048423
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 3139,
+          "active_customers": 8,
+          "retention_rate": 0.002548582351067219
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 3139,
+          "active_customers": 12,
+          "retention_rate": 0.003822873526600828
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 3139,
+          "active_customers": 12,
+          "retention_rate": 0.003822873526600828
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 3139,
+          "active_customers": 7,
+          "retention_rate": 0.0022300095571838167
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 3139,
+          "active_customers": 4,
+          "retention_rate": 0.0012742911755336094
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 3139,
+          "active_customers": 7,
+          "retention_rate": 0.0022300095571838167
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 3139,
+          "active_customers": 10,
+          "retention_rate": 0.0031857279388340237
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 3139,
+          "active_customers": 11,
+          "retention_rate": 0.003504300732717426
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 3139,
+          "active_customers": 5,
+          "retention_rate": 0.0015928639694170119
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 3139,
+          "active_customers": 4,
+          "retention_rate": 0.0012742911755336094
+        },
+        {
+          "cohort_month": "2017-06-01T00:00:00",
+          "months_since_cohort": 14,
+          "cohort_customers": 3139,
+          "active_customers": 6,
+          "retention_rate": 0.001911436763300414
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 3894,
+          "active_customers": 3894,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 3894,
+          "active_customers": 20,
+          "retention_rate": 0.005136106831022085
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 3894,
+          "active_customers": 14,
+          "retention_rate": 0.0035952747817154596
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 3894,
+          "active_customers": 10,
+          "retention_rate": 0.0025680534155110425
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 3894,
+          "active_customers": 11,
+          "retention_rate": 0.002824858757062147
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 3894,
+          "active_customers": 8,
+          "retention_rate": 0.002054442732408834
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 3894,
+          "active_customers": 12,
+          "retention_rate": 0.0030816640986132513
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 3894,
+          "active_customers": 4,
+          "retention_rate": 0.001027221366204417
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 3894,
+          "active_customers": 7,
+          "retention_rate": 0.0017976373908577298
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 3894,
+          "active_customers": 10,
+          "retention_rate": 0.0025680534155110425
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 3894,
+          "active_customers": 9,
+          "retention_rate": 0.0023112480739599386
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 3894,
+          "active_customers": 12,
+          "retention_rate": 0.0030816640986132513
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 3894,
+          "active_customers": 5,
+          "retention_rate": 0.0012840267077555213
+        },
+        {
+          "cohort_month": "2017-07-01T00:00:00",
+          "months_since_cohort": 13,
+          "cohort_customers": 3894,
+          "active_customers": 10,
+          "retention_rate": 0.0025680534155110425
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 4184,
+          "active_customers": 4184,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 4184,
+          "active_customers": 29,
+          "retention_rate": 0.006931166347992352
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 4184,
+          "active_customers": 14,
+          "retention_rate": 0.0033460803059273425
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 4184,
+          "active_customers": 11,
+          "retention_rate": 0.0026290630975143404
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 4184,
+          "active_customers": 15,
+          "retention_rate": 0.0035850860420650094
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 4184,
+          "active_customers": 22,
+          "retention_rate": 0.005258126195028681
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 4184,
+          "active_customers": 12,
+          "retention_rate": 0.0028680688336520078
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 4184,
+          "active_customers": 11,
+          "retention_rate": 0.0026290630975143404
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 4184,
+          "active_customers": 6,
+          "retention_rate": 0.0014340344168260039
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 4184,
+          "active_customers": 6,
+          "retention_rate": 0.0014340344168260039
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 4184,
+          "active_customers": 10,
+          "retention_rate": 0.002390057361376673
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 4184,
+          "active_customers": 8,
+          "retention_rate": 0.0019120458891013384
+        },
+        {
+          "cohort_month": "2017-08-01T00:00:00",
+          "months_since_cohort": 12,
+          "cohort_customers": 4184,
+          "active_customers": 4,
+          "retention_rate": 0.0009560229445506692
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 4130,
+          "active_customers": 4130,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 4130,
+          "active_customers": 28,
+          "retention_rate": 0.006779661016949152
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 4130,
+          "active_customers": 22,
+          "retention_rate": 0.005326876513317191
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 4130,
+          "active_customers": 12,
+          "retention_rate": 0.0029055690072639223
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 4130,
+          "active_customers": 19,
+          "retention_rate": 0.004600484261501211
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 4130,
+          "active_customers": 9,
+          "retention_rate": 0.0021791767554479417
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 4130,
+          "active_customers": 9,
+          "retention_rate": 0.0021791767554479417
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 4130,
+          "active_customers": 10,
+          "retention_rate": 0.002421307506053269
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 4130,
+          "active_customers": 12,
+          "retention_rate": 0.0029055690072639223
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 4130,
+          "active_customers": 7,
+          "retention_rate": 0.001694915254237288
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 4130,
+          "active_customers": 11,
+          "retention_rate": 0.0026634382566585956
+        },
+        {
+          "cohort_month": "2017-09-01T00:00:00",
+          "months_since_cohort": 11,
+          "cohort_customers": 4130,
+          "active_customers": 3,
+          "retention_rate": 0.0007263922518159806
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 4470,
+          "active_customers": 4470,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 4470,
+          "active_customers": 31,
+          "retention_rate": 0.006935123042505592
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 4470,
+          "active_customers": 11,
+          "retention_rate": 0.0024608501118568234
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 4470,
+          "active_customers": 4,
+          "retention_rate": 0.0008948545861297539
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 4470,
+          "active_customers": 10,
+          "retention_rate": 0.0022371364653243847
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 4470,
+          "active_customers": 9,
+          "retention_rate": 0.0020134228187919465
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 4470,
+          "active_customers": 10,
+          "retention_rate": 0.0022371364653243847
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 4470,
+          "active_customers": 16,
+          "retention_rate": 0.0035794183445190158
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 4470,
+          "active_customers": 12,
+          "retention_rate": 0.0026845637583892616
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 4470,
+          "active_customers": 9,
+          "retention_rate": 0.0020134228187919465
+        },
+        {
+          "cohort_month": "2017-10-01T00:00:00",
+          "months_since_cohort": 10,
+          "cohort_customers": 4470,
+          "active_customers": 9,
+          "retention_rate": 0.0020134228187919465
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 7304,
+          "active_customers": 7304,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 7304,
+          "active_customers": 40,
+          "retention_rate": 0.00547645125958379
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 7304,
+          "active_customers": 28,
+          "retention_rate": 0.0038335158817086527
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 7304,
+          "active_customers": 13,
+          "retention_rate": 0.0017798466593647317
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 7304,
+          "active_customers": 14,
+          "retention_rate": 0.0019167579408543264
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 7304,
+          "active_customers": 13,
+          "retention_rate": 0.0017798466593647317
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 7304,
+          "active_customers": 8,
+          "retention_rate": 0.001095290251916758
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 7304,
+          "active_customers": 14,
+          "retention_rate": 0.0019167579408543264
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 7304,
+          "active_customers": 10,
+          "retention_rate": 0.0013691128148959474
+        },
+        {
+          "cohort_month": "2017-11-01T00:00:00",
+          "months_since_cohort": 9,
+          "cohort_customers": 7304,
+          "active_customers": 4,
+          "retention_rate": 0.000547645125958379
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 5487,
+          "active_customers": 5487,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 5487,
+          "active_customers": 14,
+          "retention_rate": 0.0025514853289593585
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 5487,
+          "active_customers": 15,
+          "retention_rate": 0.002733734281027884
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 5487,
+          "active_customers": 19,
+          "retention_rate": 0.0034627300893019866
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 5487,
+          "active_customers": 15,
+          "retention_rate": 0.002733734281027884
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 5487,
+          "active_customers": 11,
+          "retention_rate": 0.0020047384727537817
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 5487,
+          "active_customers": 9,
+          "retention_rate": 0.0016402405686167304
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 5487,
+          "active_customers": 3,
+          "retention_rate": 0.0005467468562055768
+        },
+        {
+          "cohort_month": "2017-12-01T00:00:00",
+          "months_since_cohort": 8,
+          "cohort_customers": 5487,
+          "active_customers": 12,
+          "retention_rate": 0.002186987424822307
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 7025,
+          "active_customers": 7025,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 7025,
+          "active_customers": 24,
+          "retention_rate": 0.003416370106761566
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 7025,
+          "active_customers": 27,
+          "retention_rate": 0.0038434163701067618
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 7025,
+          "active_customers": 20,
+          "retention_rate": 0.0028469750889679717
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 7025,
+          "active_customers": 20,
+          "retention_rate": 0.0028469750889679717
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 7025,
+          "active_customers": 11,
+          "retention_rate": 0.0015658362989323844
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 7025,
+          "active_customers": 12,
+          "retention_rate": 0.001708185053380783
+        },
+        {
+          "cohort_month": "2018-01-01T00:00:00",
+          "months_since_cohort": 7,
+          "cohort_customers": 7025,
+          "active_customers": 16,
+          "retention_rate": 0.002277580071174377
+        },
+        {
+          "cohort_month": "2018-02-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 6451,
+          "active_customers": 6451,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-02-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 6451,
+          "active_customers": 25,
+          "retention_rate": 0.0038753681599751977
+        },
+        {
+          "cohort_month": "2018-02-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 6451,
+          "active_customers": 25,
+          "retention_rate": 0.0038753681599751977
+        },
+        {
+          "cohort_month": "2018-02-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 6451,
+          "active_customers": 19,
+          "retention_rate": 0.0029452798015811503
+        },
+        {
+          "cohort_month": "2018-02-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 6451,
+          "active_customers": 17,
+          "retention_rate": 0.0026352503487831343
+        },
+        {
+          "cohort_month": "2018-02-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 6451,
+          "active_customers": 14,
+          "retention_rate": 0.002170206169586111
+        },
+        {
+          "cohort_month": "2018-02-01T00:00:00",
+          "months_since_cohort": 6,
+          "cohort_customers": 6451,
+          "active_customers": 13,
+          "retention_rate": 0.002015191443187103
+        },
+        {
+          "cohort_month": "2018-03-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 6965,
+          "active_customers": 6965,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-03-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 6965,
+          "active_customers": 32,
+          "retention_rate": 0.004594400574300072
+        },
+        {
+          "cohort_month": "2018-03-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 6965,
+          "active_customers": 22,
+          "retention_rate": 0.0031586503948312994
+        },
+        {
+          "cohort_month": "2018-03-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 6965,
+          "active_customers": 20,
+          "retention_rate": 0.002871500358937545
+        },
+        {
+          "cohort_month": "2018-03-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 6965,
+          "active_customers": 9,
+          "retention_rate": 0.0012921751615218953
+        },
+        {
+          "cohort_month": "2018-03-01T00:00:00",
+          "months_since_cohort": 5,
+          "cohort_customers": 6965,
+          "active_customers": 9,
+          "retention_rate": 0.0012921751615218953
+        },
+        {
+          "cohort_month": "2018-04-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 6711,
+          "active_customers": 6711,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-04-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 6711,
+          "active_customers": 39,
+          "retention_rate": 0.00581135449262405
+        },
+        {
+          "cohort_month": "2018-04-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 6711,
+          "active_customers": 21,
+          "retention_rate": 0.0031291908806437194
+        },
+        {
+          "cohort_month": "2018-04-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 6711,
+          "active_customers": 16,
+          "retention_rate": 0.0023841454328714052
+        },
+        {
+          "cohort_month": "2018-04-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 6711,
+          "active_customers": 9,
+          "retention_rate": 0.0013410818059901655
+        },
+        {
+          "cohort_month": "2018-05-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 6622,
+          "active_customers": 6622,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-05-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 6622,
+          "active_customers": 35,
+          "retention_rate": 0.005285412262156448
+        },
+        {
+          "cohort_month": "2018-05-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 6622,
+          "active_customers": 18,
+          "retention_rate": 0.002718212020537602
+        },
+        {
+          "cohort_month": "2018-05-01T00:00:00",
+          "months_since_cohort": 3,
+          "cohort_customers": 6622,
+          "active_customers": 14,
+          "retention_rate": 0.0021141649048625794
+        },
+        {
+          "cohort_month": "2018-06-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 5940,
+          "active_customers": 5940,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-06-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 5940,
+          "active_customers": 25,
+          "retention_rate": 0.004208754208754209
+        },
+        {
+          "cohort_month": "2018-06-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 5940,
+          "active_customers": 17,
+          "retention_rate": 0.002861952861952862
+        },
+        {
+          "cohort_month": "2018-06-01T00:00:00",
+          "months_since_cohort": 4,
+          "cohort_customers": 5940,
+          "active_customers": 1,
+          "retention_rate": 0.00016835016835016836
+        },
+        {
+          "cohort_month": "2018-07-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 6071,
+          "active_customers": 6071,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-07-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 6071,
+          "active_customers": 44,
+          "retention_rate": 0.007247570416735299
+        },
+        {
+          "cohort_month": "2018-07-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 6071,
+          "active_customers": 2,
+          "retention_rate": 0.00032943501894251357
+        },
+        {
+          "cohort_month": "2018-08-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 6271,
+          "active_customers": 6271,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-08-01T00:00:00",
+          "months_since_cohort": 1,
+          "cohort_customers": 6271,
+          "active_customers": 7,
+          "retention_rate": 0.001116249402009249
+        },
+        {
+          "cohort_month": "2018-08-01T00:00:00",
+          "months_since_cohort": 2,
+          "cohort_customers": 6271,
+          "active_customers": 2,
+          "retention_rate": 0.0003189284005740711
+        },
+        {
+          "cohort_month": "2018-09-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 5,
+          "active_customers": 5,
+          "retention_rate": 1.0
+        },
+        {
+          "cohort_month": "2018-10-01T00:00:00",
+          "months_since_cohort": 0,
+          "cohort_customers": 1,
+          "active_customers": 1,
+          "retention_rate": 1.0
+        }
+      ]
+    },
+    "experiment_decision_latest": {
+      "row_count": 1,
+      "records": [
+        {
+          "experiment_id": "marketing_ab",
+          "control_variant": "psa",
+          "treatment_variant": "ad",
+          "control_rate": 0.01785410644448223,
+          "treatment_rate": 0.025546559636683747,
+          "absolute_uplift": 0.007692453192201517,
+          "relative_uplift": 0.43085064022225833,
+          "ci_lower": 0.00595090043017032,
+          "ci_upper": 0.009434005954232714,
+          "p_value": 1.7053025658242404e-13,
+          "decision": "ship"
+        }
+      ]
+    },
+    "location_top_opportunities": {
+      "row_count": 15,
+      "records": [
+        {
+          "rank": 1,
+          "neighbourhood": "Khlong Toei",
+          "opportunity_score": 0.7102485689145144,
+          "demand_score": 0.9801297155304577,
+          "price_score": 0.4038748137108793,
+          "poi_score": 0.5,
+          "median_price": 1600.0,
+          "listing_count": 2320
+        },
+        {
+          "rank": 2,
+          "neighbourhood": "Vadhana",
+          "opportunity_score": 0.6916077182225232,
+          "demand_score": 0.86087207392548,
+          "price_score": 0.4890355546093251,
+          "poi_score": 0.5,
+          "median_price": 1800.0,
+          "listing_count": 2515
+        },
+        {
+          "rank": 3,
+          "neighbourhood": "Bang Rak",
+          "opportunity_score": 0.5424269738400028,
+          "demand_score": 0.654420810816927,
+          "price_score": 0.4890355546093251,
+          "poi_score": 0.5,
+          "median_price": 1800.0,
+          "listing_count": 844
+        },
+        {
+          "rank": 4,
+          "neighbourhood": "Parthum Wan",
+          "opportunity_score": 0.5259832901709923,
+          "demand_score": 0.5852481951621545,
+          "price_score": 0.5884607196082606,
+          "poi_score": 0.5,
+          "median_price": 2033.5,
+          "listing_count": 502
+        },
+        {
+          "rank": 5,
+          "neighbourhood": "Ratchathewi",
+          "opportunity_score": 0.5151260591728611,
+          "demand_score": 0.6299062779437364,
+          "price_score": 0.3583138173302108,
+          "poi_score": 0.5,
+          "median_price": 1493.0,
+          "listing_count": 1225
+        },
+        {
+          "rank": 6,
+          "neighbourhood": "Nong Chok",
+          "opportunity_score": 0.5064001906497849,
+          "demand_score": 0.327603705002302,
+          "price_score": 1.0,
+          "poi_score": 0.5,
+          "median_price": 3000.0,
+          "listing_count": 15
+        },
+        {
+          "rank": 7,
+          "neighbourhood": "Huai Khwang",
+          "opportunity_score": 0.49229769922153127,
+          "demand_score": 0.6192574432167727,
+          "price_score": 0.267617628273366,
+          "poi_score": 0.5,
+          "median_price": 1280.0,
+          "listing_count": 1328
+        },
+        {
+          "rank": 8,
+          "neighbourhood": "Sathon",
+          "opportunity_score": 0.47509087199545624,
+          "demand_score": 0.6423363449254621,
+          "price_score": 0.23312752820949542,
+          "poi_score": 0.5,
+          "median_price": 1199.0,
+          "listing_count": 881
+        },
+        {
+          "rank": 9,
+          "neighbourhood": "Phaya Thai",
+          "opportunity_score": 0.47128740903154565,
+          "demand_score": 0.6283633673289496,
+          "price_score": 0.31488183947200343,
+          "poi_score": 0.5,
+          "median_price": 1391.0,
+          "listing_count": 413
+        },
+        {
+          "rank": 10,
+          "neighbourhood": "Pom Prap Sattru Phai",
+          "opportunity_score": 0.4414634618929363,
+          "demand_score": 0.5199281015430683,
+          "price_score": 0.4138812007664467,
+          "poi_score": 0.5,
+          "median_price": 1623.5,
+          "listing_count": 132
+        },
+        {
+          "rank": 11,
+          "neighbourhood": "Samphanthawong",
+          "opportunity_score": 0.43093773169698973,
+          "demand_score": 0.44361401152655394,
+          "price_score": 0.49499680647221633,
+          "poi_score": 0.5,
+          "median_price": 1814.0,
+          "listing_count": 125
+        },
+        {
+          "rank": 12,
+          "neighbourhood": "Phra Nakhon",
+          "opportunity_score": 0.41904355829718704,
+          "demand_score": 0.5466918702304694,
+          "price_score": 0.19863742814562488,
+          "poi_score": 0.5,
+          "median_price": 1118.0,
+          "listing_count": 651
+        },
+        {
+          "rank": 13,
+          "neighbourhood": "Phra Khanong",
+          "opportunity_score": 0.41321883556742156,
+          "demand_score": 0.5684180131187909,
+          "price_score": 0.14583776878858845,
+          "poi_score": 0.5,
+          "median_price": 994.0,
+          "listing_count": 618
+        },
+        {
+          "rank": 14,
+          "neighbourhood": "Khlong San",
+          "opportunity_score": 0.41254089668316857,
+          "demand_score": 0.5076078566866741,
+          "price_score": 0.27613370236321055,
+          "poi_score": 0.5,
+          "median_price": 1300.0,
+          "listing_count": 394
+        },
+        {
+          "rank": 15,
+          "neighbourhood": "Din Daeng",
+          "opportunity_score": 0.41074147735661876,
+          "demand_score": 0.5361531565632176,
+          "price_score": 0.2122631466893762,
+          "poi_score": 0.5,
+          "median_price": 1150.0,
+          "listing_count": 463
+        }
+      ]
+    },
+    "monitoring_latest_modules": {
+      "row_count": 3,
+      "records": [
+        {
+          "module": "forecasting",
+          "metric_rows": 12,
+          "latest_run_ts": "2026-07-05T06:35:26+00:00"
+        },
+        {
+          "module": "growth",
+          "metric_rows": 1,
+          "latest_run_ts": "2026-07-05T06:35:36+00:00"
+        },
+        {
+          "module": "monitoring",
+          "metric_rows": 27,
+          "latest_run_ts": "2026-07-05T06:35:43+00:00"
+        }
+      ]
+    }
+  }
+}

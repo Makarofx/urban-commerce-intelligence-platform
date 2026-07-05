@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-07-05T06:35:49+00:00",
+  "db_path": "data/processed/urban_commerce.duckdb",
+  "data_readiness": {
+    "ready": 5,
+    "total": 5,
+    "datasets": [
+      {
+        "id": "m5",
+        "display_name": "M5 Forecasting Accuracy",
+        "raw_folder": "data/raw/m5",
+        "ready": true,
+        "missing": [],
+        "source_url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data"
+      },
+      {
+        "id": "olist",
+        "display_name": "Olist Brazilian E-Commerce Public Dataset",
+        "raw_folder": "data/raw/olist",
+        "ready": true,
+        "missing": [],
+        "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
+      },
+      {
+        "id": "marketing_ab",
+        "display_name": "Marketing A/B Testing Dataset",
+        "raw_folder": "data/raw/marketing_ab",
+        "ready": true,
+        "missing": [],
+        "source_url": "https://www.kaggle.com/datasets/faviovaz/marketing-ab-testing"
+      },
+      {
+        "id": "inside_airbnb_bangkok",
+        "display_name": "Inside Airbnb Bangkok",
+        "raw_folder": "data/raw/inside_airbnb_bangkok",
+        "ready": true,
+        "missing": [],
+        "source_url": "https://insideairbnb.com/get-the-data/"
+      },
+      {
+        "id": "osm",
+        "display_name": "OpenStreetMap POI Features",
+        "raw_folder": "data/raw/osm",
+        "ready": true,
+        "missing": [],
+        "source_url": "https://wiki.openstreetmap.org/wiki/Overpass_API"
+      }
+    ]
+  },
+  "highlights": {
+    "forecast": "exponential_smoothing selected by lowest validation MAPE (105.3%). 560 forecast rows are available.",
+    "inventory": "0 forecast rows are flagged for stockout risk.",
+    "growth": "87,008 customers scored; average churn probability is 97.6%.",
+    "experiment": "Experiment decision is ship with absolute uplift 0.8% and p-value 0.0000.",
+    "location": "Top Bangkok opportunity is Khlong Toei (score 0.710)."
+  }
+}

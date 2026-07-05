@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-07-05T06:35:49+00:00",
+  "summary": {
+    "passed": 12,
+    "failed": 0
+  },
+  "steps": [
+    {
+      "name": "write_data_checklist",
+      "status": "passed",
+      "detail": "Raw data download checklist written to D:\\RATTANUNT\\Project\\Urban Commerce Intelligence Platform\\reports\\raw_data_download_checklist.md. Datasets ready: 5/5."
+    },
+    {
+      "name": "validate_raw_data",
+      "status": "passed",
+      "detail": "Raw data validation complete. Passed: 20; warnings: 1; failed: 0; report: D:\\RATTANUNT\\Project\\Urban Commerce Intelligence Platform\\reports\\raw_data_validation_report.md."
+    },
+    {
+      "name": "build_warehouse",
+      "status": "passed",
+      "detail": "WarehouseBuildResult(summary='Warehouse built at D:\\\\RATTANUNT\\\\Project\\\\Urban Commerce Intelligence Platform\\\\data\\\\processed\\\\urban_commerce.duckdb. Loaded datasets: m5, olist, marketing_ab, inside_airbnb_bangkok, osm.', db_path=WindowsPath('D:/RATTANUNT/Project/Urban Commerce Intelligence Platform/data/processed/urban_commerce.duckdb'), report_path=WindowsPath('D:/RATTANUNT/Project/Urban Commerce Intelligence Platform/reports/data_quality_report.md'), validations=[ValidationResult(dataset='m5', status='loaded', detail='Loaded sales_train_evaluation.csv.', row_count=970500), ValidationResult(dataset='olist', status='loaded', detail='Loaded Olist marketplace tables.', row_count=99441), ValidationResult(dataset='marketing_ab', status='loaded', detail='Loaded marketing_AB.csv.', row_count=588101), ValidationResult(dataset='inside_airbnb_bangkok', status='loaded', detail='Loaded Bangkok listing data.', row_count=17396), ValidationResult(dataset='osm', status='loaded', detail='Loaded poi_features.csv.', row_count=50)])"
+    },
+    {
+      "name": "train_forecast",
+      "status": "passed",
+      "detail": "Forecast training complete. Best model: exponential_smoothing; validation MAPE: 1.0525; forecast rows: 560."
+    },
+    {
+      "name": "train_growth",
+      "status": "passed",
+      "detail": "Growth model complete. Model: random_forest_repeat_purchase; scored customers: 87008; validation metric: 0.6165."
+    },
+    {
+      "name": "evaluate_experiment",
+      "status": "passed",
+      "detail": "Experiment marketing_ab evaluated. Decision: ship; absolute uplift: 0.0077; p-value: 0.0000."
+    },
+    {
+      "name": "score_locations",
+      "status": "passed",
+      "detail": "Location scoring complete. Scored locations: 25; top location: Khlong Toei."
+    },
+    {
+      "name": "run_monitoring",
+      "status": "passed",
+      "detail": "Monitoring refresh complete. Metric rows written: 27."
+    },
+    {
+      "name": "export_bi_tables",
+      "status": "passed",
+      "detail": "BI export complete. Files written: 19; manifest: D:\\RATTANUNT\\Project\\Urban Commerce Intelligence Platform\\data\\exports\\bi\\BI_EXPORT_MANIFEST.md."
+    },
+    {
+      "name": "write_business_report",
+      "status": "passed",
+      "detail": "Business summary written to D:\\RATTANUNT\\Project\\Urban Commerce Intelligence Platform\\reports\\business_summary.md. Sections: 9."
+    },
+    {
+      "name": "write_business_metrics",
+      "status": "passed",
+      "detail": "Business metrics report written to D:\\RATTANUNT\\Project\\Urban Commerce Intelligence Platform\\reports\\business_metrics_report.md. Queries executed: 9."
+    },
+    {
+      "name": "audit_readiness",
+      "status": "passed",
+      "detail": "Readiness audit complete. Passed: 64; warnings: 0; missing: 0; report: D:\\RATTANUNT\\Project\\Urban Commerce Intelligence Platform\\reports\\portfolio_readiness_report.md."
+    }
+  ]
+}

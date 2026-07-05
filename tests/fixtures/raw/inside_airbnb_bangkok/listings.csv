@@ -1,0 +1,8 @@
+id,name,neighbourhood,latitude,longitude,room_type,price,minimum_nights,availability_365,number_of_reviews,reviews_per_month
+1,Sukhumvit Studio,Sukhumvit,13.736,100.561,Entire home/apt,$1800,2,120,80,2.5
+2,Sukhumvit Condo,Sukhumvit,13.735,100.563,Entire home/apt,$2200,2,90,120,3.2
+3,Silom Room,Silom,13.728,100.535,Private room,$1500,1,160,70,2.0
+4,Silom Apartment,Silom,13.730,100.536,Entire home/apt,$2100,2,100,100,2.8
+5,Ari Loft,Ari,13.780,100.544,Entire home/apt,$1700,3,180,60,1.6
+6,Ari Room,Ari,13.781,100.545,Private room,$1200,1,240,40,1.0
+

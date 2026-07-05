@@ -1,0 +1,412 @@
+{
+  "generated_at": "2026-07-05T07:59:37+00:00",
+  "summary": {
+    "passed": 67,
+    "warnings": 0,
+    "missing": 0
+  },
+  "items": [
+    {
+      "category": "repo",
+      "name": "README.md",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "IMPLEMENTATION_PLAN.md",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "pyproject.toml",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": ".env.example",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "Dockerfile",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "docker-compose.yml",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": ".dockerignore",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": ".github/workflows/tests.yml",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "data/README.md",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "data/source_manifest.json",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "sql/schema.sql",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "sql/business_metrics.sql",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "notebooks/README.md",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "notebooks/01_portfolio_walkthrough.ipynb",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "scripts/finalize_portfolio.ps1",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "reports/process_log.md",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "src/urban_commerce/cli.py",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "src/urban_commerce/api/main.py",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "streamlit_app/app.py",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "repo",
+      "name": "tests/test_full_pipeline_and_api.py",
+      "status": "passed",
+      "detail": "Present."
+    },
+    {
+      "category": "docker_artifact",
+      "name": "dockerfile_runtime",
+      "status": "passed",
+      "detail": "Dockerfile defines the Python runtime, package install, and service ports."
+    },
+    {
+      "category": "docker_artifact",
+      "name": "dockerfile_project_artifacts",
+      "status": "passed",
+      "detail": "Dockerfile copies package code plus portfolio support artifacts."
+    },
+    {
+      "category": "docker_artifact",
+      "name": "compose_api_service",
+      "status": "passed",
+      "detail": "Compose API service has command, port, environment, and persistent mounts."
+    },
+    {
+      "category": "docker_artifact",
+      "name": "compose_streamlit_service",
+      "status": "passed",
+      "detail": "Compose Streamlit service has command, port, environment, and persistent mounts."
+    },
+    {
+      "category": "docker_artifact",
+      "name": "compose_healthchecks",
+      "status": "passed",
+      "detail": "Compose defines API and Streamlit health checks."
+    },
+    {
+      "category": "docker_artifact",
+      "name": "dockerignore_large_local_artifacts",
+      "status": "passed",
+      "detail": "Docker ignore excludes raw data, generated databases, model artifacts, and local envs."
+    },
+    {
+      "category": "raw_data",
+      "name": "m5",
+      "status": "passed",
+      "detail": "Found required files under data/raw/m5. Source: https://www.kaggle.com/competitions/m5-forecasting-accuracy/data."
+    },
+    {
+      "category": "raw_data",
+      "name": "olist",
+      "status": "passed",
+      "detail": "Found required files under data/raw/olist. Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce."
+    },
+    {
+      "category": "raw_data",
+      "name": "marketing_ab",
+      "status": "passed",
+      "detail": "Found required files under data/raw/marketing_ab. Source: https://www.kaggle.com/datasets/faviovaz/marketing-ab-testing."
+    },
+    {
+      "category": "raw_data",
+      "name": "inside_airbnb_bangkok",
+      "status": "passed",
+      "detail": "Found required files under data/raw/inside_airbnb_bangkok. Source: https://insideairbnb.com/get-the-data/."
+    },
+    {
+      "category": "raw_data",
+      "name": "osm",
+      "status": "passed",
+      "detail": "Found required files under data/raw/osm. Source: https://wiki.openstreetmap.org/wiki/Overpass_API."
+    },
+    {
+      "category": "database",
+      "name": "urban_commerce.duckdb",
+      "status": "passed",
+      "detail": "Database found at data/processed/urban_commerce.duckdb."
+    },
+    {
+      "category": "database_table",
+      "name": "dim_date",
+      "status": "passed",
+      "detail": "2575 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "dim_product",
+      "status": "passed",
+      "detail": "33451 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "dim_customer",
+      "status": "passed",
+      "detail": "99441 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "dim_location",
+      "status": "passed",
+      "detail": "4360 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "dim_store_or_merchant",
+      "status": "passed",
+      "detail": "3096 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "fact_orders",
+      "status": "passed",
+      "detail": "99441 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "fact_order_items",
+      "status": "passed",
+      "detail": "112650 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "fact_daily_demand",
+      "status": "passed",
+      "detail": "970500 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "fact_user_events",
+      "status": "passed",
+      "detail": "99441 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "fact_experiments",
+      "status": "passed",
+      "detail": "588101 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "fact_property_listings",
+      "status": "passed",
+      "detail": "17396 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "fact_poi_features",
+      "status": "passed",
+      "detail": "50 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "model_forecast_output",
+      "status": "passed",
+      "detail": "560 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "model_churn_scores",
+      "status": "passed",
+      "detail": "87008 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "model_growth_feature_importance",
+      "status": "passed",
+      "detail": "5 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "model_location_scores",
+      "status": "passed",
+      "detail": "25 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "model_monitoring_metrics",
+      "status": "passed",
+      "detail": "40 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "experiment_results",
+      "status": "passed",
+      "detail": "1 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "growth_cohort_retention",
+      "status": "passed",
+      "detail": "225 rows."
+    },
+    {
+      "category": "database_table",
+      "name": "growth_funnel_metrics",
+      "status": "passed",
+      "detail": "5 rows."
+    },
+    {
+      "category": "model_artifact",
+      "name": "forecast_model.joblib",
+      "status": "passed",
+      "detail": "Artifact exists."
+    },
+    {
+      "category": "model_artifact",
+      "name": "growth_model.joblib",
+      "status": "passed",
+      "detail": "Artifact exists."
+    },
+    {
+      "category": "model_artifact",
+      "name": "location_model.joblib",
+      "status": "passed",
+      "detail": "Artifact exists."
+    },
+    {
+      "category": "bi_export",
+      "name": "BI_EXPORT_MANIFEST.md",
+      "status": "passed",
+      "detail": "Manifest exists."
+    },
+    {
+      "category": "bi_export",
+      "name": "csv_files",
+      "status": "passed",
+      "detail": "19 CSV files found."
+    },
+    {
+      "category": "portfolio_polish",
+      "name": "raw_data_download_checklist.md",
+      "status": "passed",
+      "detail": "reports/raw_data_download_checklist.md exists."
+    },
+    {
+      "category": "portfolio_polish",
+      "name": "data_quality_report.md",
+      "status": "passed",
+      "detail": "reports/data_quality_report.md exists."
+    },
+    {
+      "category": "portfolio_polish",
+      "name": "business_metrics_report.md",
+      "status": "passed",
+      "detail": "reports/business_metrics_report.md exists."
+    },
+    {
+      "category": "portfolio_polish",
+      "name": "business_summary.md",
+      "status": "passed",
+      "detail": "reports/business_summary.md exists."
+    },
+    {
+      "category": "portfolio_polish",
+      "name": "experiment_report.md",
+      "status": "passed",
+      "detail": "reports/experiment_report.md exists."
+    },
+    {
+      "category": "portfolio_polish",
+      "name": "dashboard_screenshots",
+      "status": "passed",
+      "detail": "1 screenshot files found."
+    },
+    {
+      "category": "runtime",
+      "name": "http://127.0.0.1:8000/health",
+      "status": "passed",
+      "detail": "HTTP 200."
+    },
+    {
+      "category": "runtime",
+      "name": "http://127.0.0.1:8501/_stcore/health",
+      "status": "passed",
+      "detail": "HTTP 200."
+    },
+    {
+      "category": "runtime",
+      "name": "docker_compose",
+      "status": "passed",
+      "detail": "Docker Compose is installed via `docker compose`: Docker Compose version v5.3.0. Docker daemon server version: 29.6.1."
+    },
+    {
+      "category": "definition_of_done",
+      "name": "portfolio_complete",
+      "status": "passed",
+      "detail": "All audited gates passed."
+    }
+  ]
+}
