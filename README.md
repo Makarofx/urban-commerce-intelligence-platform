@@ -6,15 +6,6 @@ End-to-end business ML portfolio platform for demand forecasting, user growth an
 
 Retail, marketplace, and property-tech teams need reusable analytics and ML outputs for planning, growth, experimentation, and expansion decisions. This project demonstrates a production-style workflow: raw data ingestion, SQL-modeled warehouse tables, model training, BI-ready outputs, API serving, monitoring, and a Streamlit dashboard.
 
-Target company fit:
-
-| Company | Proof in this project |
-|---|---|
-| SCG | End-to-end ML pipeline, evaluation, deployment-ready API, monitoring, stakeholder reports |
-| CP Axtra | Demand forecasting, MAPE/MAE/RMSE, inventory-style recommendations, BI outputs |
-| LINE MAN Wongnai | Cohort retention, funnel metrics, churn/repeat prediction, A/B test evaluation |
-| AP Thailand | Bangkok listing intelligence, POI enrichment, location scoring, map dashboard |
-
 ## Architecture
 
 ```mermaid
